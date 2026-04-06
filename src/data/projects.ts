@@ -28,7 +28,7 @@ export const PROJECTS: Project[] = [
     title: 'Seidrum',
     description: 'Always-on personal agent kernel. Rust core with NATS JetStream for event routing, ArangoDB for long-term memory, and a plugin system so agents can be written in any language.',
     tags: ['Rust', 'AI Agents', 'Event-Driven', 'Knowledge Graph'],
-    url: 'https://github.com/seidrum/seidrum',
+    url: 'https://seidrum.com',
   },
   {
     title: 'Tentaclia',
