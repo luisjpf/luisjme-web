@@ -59,7 +59,7 @@ export default function Hero() {
             </h1>
 
             <p className="mt-6 text-lg sm:text-xl text-slate-400 leading-relaxed max-w-xl mx-auto lg:mx-0">
-              CTO & engineering leader. 15+ years turning early-stage ideas into products used by millions — from fintech to wellness to AI.
+              Hands-on CTO with 15+ years building and scaling consumer wellness and social apps, crypto/wallet infrastructure and AI-enabled products used by millions.
             </p>
 
             {/* CTA buttons */}

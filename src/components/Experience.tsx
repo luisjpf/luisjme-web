@@ -32,13 +32,15 @@ export default function Experience() {
                   </div>
 
                   {/* Logo banner */}
-                  <div className={`flex items-center justify-center rounded-lg mb-4 h-14 sm:h-16 px-5 w-fit bg-white/[0.06] border border-white/[0.04] ${exp.logoContainerClass ?? ''}`}>
-                    <img
-                      src={exp.logo}
-                      alt={`${exp.company} logo`}
-                      className={`object-contain max-w-[180px] sm:max-w-[220px] ${exp.logoHeight}`}
-                    />
-                  </div>
+                  {exp.logo && (
+                    <div className={`flex items-center justify-center rounded-lg mb-4 h-14 sm:h-16 px-5 w-fit bg-white/[0.06] border border-white/[0.04] ${exp.logoContainerClass ?? ''}`}>
+                      <img
+                        src={exp.logo}
+                        alt={`${exp.company} logo`}
+                        className={`object-contain max-w-[180px] sm:max-w-[220px] ${exp.logoHeight}`}
+                      />
+                    </div>
+                  )}
 
                   <div className="flex flex-col gap-0.5 sm:flex-row sm:items-baseline sm:justify-between">
                     <div>
