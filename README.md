@@ -10,7 +10,7 @@ Live at [luisj.me](https://luisj.me) (also available at [luisjme-site.web.app](h
 - **Build:** Vite 8 with Oxc parser
 - **Styling:** Tailwind CSS 4 + DaisyUI 5
 - **Animations:** Motion (Framer Motion) — parallax, scroll reveals, mouse-tracking glow effects
-- **Hosting:** Firebase Hosting with custom domain via Cloudflare DNS
+- **Hosting:** Firebase Hosting with custom domain via Cloudflare DNS, deployed by GitHub Actions
 
 ## Getting Started
 
@@ -61,7 +61,16 @@ public/
 
 ## Deployment
 
-The site is deployed to Firebase Hosting. The custom domain `luisj.me` is managed through Cloudflare DNS (DNS-only mode, no proxy) pointing to Firebase's IP.
+The site is deployed to Firebase Hosting (project and site `luisjme-site`). The custom domain `luisj.me` is managed through Cloudflare DNS (DNS-only mode, no proxy) pointing to Firebase's IP.
+
+Every push to `main` builds the site and deploys it automatically with GitHub Actions (`.github/workflows/deploy.yml`). Pull requests only run the lint and build check. You can also re-run a deploy from the Actions tab (**Run workflow**).
+
+The workflow authenticates to Google Cloud with keyless Workload Identity Federation, so no keys or secrets are stored in the repository:
+
+- Workload Identity Pool `github-actions` / provider `github-luisjme-web`, limited to this repository's `main` branch.
+- Service account `github-deployer@luisjme-site.iam.gserviceaccount.com` with `roles/firebasehosting.admin` and `roles/serviceusage.serviceUsageConsumer`.
+
+Manual deploy (needs `firebase login` first):
 
 ```bash
 npm run build
