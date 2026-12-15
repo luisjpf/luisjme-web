@@ -8,7 +8,7 @@ export const STATS = [
 ]
 
 export const TECH_STACK = [
-  'TypeScript', 'Python', 'Rust', 'React Native', 'Flutter',
-  'Node.js', 'GCP', 'Firebase', 'PostgreSQL', 'MongoDB',
-  'Docker', 'AI/LLM Engineering',
+  'TypeScript', 'Node.js', 'React', 'Next.js', 'React Native', 'Flutter/Dart',
+  'Python', 'Rust', 'Solidity', 'PostgreSQL', 'MongoDB', 'MySQL',
+  'AWS', 'GCP', 'Firebase', 'Vercel', 'Docker', 'Claude Code', 'RAG', 'MCP',
 ]
